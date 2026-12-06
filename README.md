@@ -1,4 +1,4 @@
-<img width="448" height="400" alt="elif" src="https://github.com/user-attachments/assets/db86aa26-79ca-45ff-9060-db131d85709e" />
+<img align="right" width="400" alt="Elif piksel animasyon" src="https://github.com/user-attachments/assets/db86aa26-79ca-45ff-9060-db131d85709e" />
 
 ### 👋 Merhaba, ben Elif!
 
