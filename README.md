@@ -18,12 +18,18 @@
 
 | Proje | Açıklama | Teknolojiler |
 |---|---|---|
+| [**Gurbet Sepeti**](https://github.com/elifozer88/gurbet-sepeti) | Almanya'daki Türkler için internetsiz etiket okuma, çeviri ve içerik kontrolü yapan mobil uygulama | Flutter, Dart |
+| 🔒 **Knife Surface Analysis** | Erasmus+ araştırması: bıçak yüzey pürüzlülüğünün (Ra) görüntü özellikleriyle sınıflandırılması ve tahmini | Python, scikit-learn |
 | [**YE·ATLAS**](https://github.com/elifozer88/yenilenebilir_enerji_optimizasyonu) | İzmir için AHP tabanlı GES/RES uygunluk atlası | FastAPI, PostGIS, React |
+| 🔒 **Mavi Satış Analizi** | Denim satış verisinin analizi ve Power BI dashboard'u | Python, Power BI |
 | [**Netflix RAG Chatbot**](https://github.com/elifozer88/netflix-rag-chatbot) | Gemini ve RAG ile Netflix içerik öneri chatbotu ([demo](https://netflix-rag-chatbot-8dfx6pyfbmoewm76tjmb6c.streamlit.app/)) | Python, Streamlit |
 | [**KahveCell**](https://github.com/elifozer88/kahvecell) | Kafe keşfi, abonelik ve QR kodla sipariş demosu | FastAPI, React |
 | [**Breast Cancer Detection**](https://github.com/elifozer88/breast_cancer_detection_CNN) | CNN ile meme dokusu görüntüsü sınıflandırma | TensorFlow/Keras |
+| 🔒 **Psikoterapi Web Sitesi** | Bir psikoterapi muayenehanesi için iki dilli (TR/DE) tanıtım sitesi | HTML, CSS |
 | [**VetCare Voting DApp**](https://github.com/elifozer88/VetCare-Voting) | Veteriner hekimler için oylama ve bağış platformu | Stellar, Soroban |
 | [**E-Ticaret Stok Yönetimi**](https://github.com/elifozer88/Sunucu_Donem_Odevi_2026) | RESTful API tabanlı stok yönetim sistemi | Node.js, MySQL |
+
+<sub>🔒 Özel repo: kodu paylaşılmıyor.</sub>
 
 ---
 
