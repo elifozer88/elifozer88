@@ -1,4 +1,4 @@
-<img align="right" src="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub/assets/74038190/08fa9f5b-dcb7-4f5e-8721-203468dda5f3" width="300" />
+<img width="448" height="400" alt="elif" src="https://github.com/user-attachments/assets/db86aa26-79ca-45ff-9060-db131d85709e" />
 
 ### 👋 Merhaba, ben Elif!
 
